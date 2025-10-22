@@ -1,0 +1,19 @@
+{
+    "name": "luebken-claude-plugins",
+    "metadata": {
+        "description": "A collection of Claude plugins developed by Matthias Luebken."
+    },
+    "owner": {
+        "name": "Matthias Luebken",
+        "email": "matthias@lastname.com"
+    },
+    "plugins": [
+        {
+            "name": "validate-md",
+            "description": "Validates markdown files with YAML frontmatter against JSON Schema definitions.",
+            "source": "./plugins/validate-md/",
+            "commands": "./plugins/validate-md/comomands/validate-md.md",
+            "skills": "./plugins/validate-md/skills/validate-md/SKILL.md"
+        }
+    ]
+}
